@@ -3,7 +3,7 @@
 An end-to-end Machine Learning project that recommends movies based on content similarity. Built with Python (scikit-learn) for the ML pipeline and Next.js for a blazing fast, highly aesthetic frontend and backend API.
 
 ## 🚀 Live Demo
-> **[Vercel Deployment Link Will Go Here]**
+> **[Live Demo on Vercel](https://vercel.com/amulya-h-n-s-projects)**
 
 ## ✨ Features
 - **Machine Learning Powered:** Uses Natural Language Processing (CountVectorizer) and Cosine Similarity to find movies with similar genres, keywords, and overviews.
